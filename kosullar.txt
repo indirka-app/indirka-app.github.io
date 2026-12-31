@@ -1,0 +1,68 @@
+﻿İNDİRKA KULLANIM KOŞULLARI
+(English version below)
+
+Son güncelleme: 1 Ocak 2027
+
+İndirka'yı indirerek, kurarak ya da kullanarak bu koşulları kabul etmiş olursun. Kabul etmiyorsan programı kullanma.
+
+1. Kullanım izni
+İndirka'yı kendi bilgisayarlarına ücretsiz kurup kullanabilirsin. Program sana satılmaz, yalnızca kullanım izni verilir. İndirka'ya ait bütün haklar geliştiricisinde saklıdır.
+
+2. İzin verilmeyenler
+Geliştiriciden yazılı izin almadan:
+- programı ya da eklentisini değiştirip dağıtamazsın,
+- kurulum dosyasını başka bir yerde yayımlayamaz, satamaz ya da başka bir programla paketleyemezsin,
+- kodunu kopyalayıp başka bir programda kullanamazsın,
+- "İndirka" adını ve logosunu, resmî sürümmüş izlenimi verecek biçimde kullanamazsın.
+Programı kaynak koda çevirmek (tersine mühendislik) da yasaktır; yasanın açıkça izin verdiği durumlar ve aşağıdaki açık kaynak parçaların lisanslarının tanıdığı haklar bunun dışındadır.
+Resmî sayfanın bağlantısını dilediğin gibi paylaşabilirsin: https://indirka-app.github.io
+
+3. Açık kaynak parçalar
+İndirka, kendi lisansları olan açık kaynak parçalar içerir (lisanslar.txt). O parçalar için kendi lisansları geçerlidir; bu koşullar onların verdiği hakları kısıtlamaz.
+
+4. Senin sorumluluğun
+Ne indirdiğinden sen sorumlusun. Yalnızca indirme hakkın olan içerikleri indir, sitelerin kurallarına ve yasalara uy.
+
+5. Garanti
+Program "olduğu gibi" sunulur; hatasız ya da kesintisiz çalışacağı garanti edilmez. Yasanın izin verdiği ölçüde geliştirici, programın kullanımından doğan zararlardan (veri kaybı dahil) sorumlu değildir. Tüketici olarak yasadan doğan ve vazgeçilemeyen hakların saklıdır.
+
+6. Değişiklikler
+Bu koşullar sonraki sürümlerde değişebilir. Güncel metin resmî sayfada durur.
+
+İletişim: https://github.com/indirka-app/indirka/issues
+
+
+==============================================================================
+
+
+INDIRKA TERMS OF USE
+
+Last updated: January 1, 2027
+
+By downloading, installing or using Indirka you accept these terms. If you don't accept them, don't use the app.
+
+1. Permission to use
+You may install and use Indirka on your own computers free of charge. The app is licensed to you, not sold. All rights in Indirka are reserved by its developer.
+
+2. What isn't allowed
+Without the developer's written permission you may not:
+- modify the app or its extension and distribute the result,
+- publish the installer elsewhere, sell it, or bundle it with other software,
+- copy its code into another program,
+- use the "Indirka" name or logo in a way that suggests an official version.
+Reverse engineering is also not allowed, except where the law expressly permits it and except for rights granted by the licenses of the open source components below.
+You're welcome to share the link to the official page: https://indirka-app.github.io
+
+3. Open source components
+Indirka includes open source components with their own licenses (lisanslar.txt). Those licenses apply to those components, and nothing in these terms limits the rights they give you.
+
+4. Your responsibility
+You are responsible for what you download. Only download content you have the right to download, and follow the rules of each site and the law.
+
+5. Warranty
+The app is provided "as is", without a guarantee that it will be error-free or uninterrupted. To the extent the law allows, the developer isn't liable for damages arising from using the app, including loss of data. Your mandatory rights as a consumer are not affected.
+
+6. Changes
+These terms may change in later versions. The current text is on the official page.
+
+Contact: https://github.com/indirka-app/indirka/issues
